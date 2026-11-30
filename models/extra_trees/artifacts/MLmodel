@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Dell/OneDrive/Desktop/MLOPS Project/models/extra_trees/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.16.1
+model_id: m-a8dc6d8ac09c499eb4280c274132d4f6
+model_size_bytes: 15044523
+model_uuid: m-08556d870ec24044bc99d538e2352591
+prompts: null
+run_id: 31c38f8ed55c4495ba96d3f2b3bef3a5
+utc_time_created: '2026-11-29 07:52:11.081850'

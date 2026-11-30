@@ -1,0 +1,26 @@
+{
+    "applicant":  {
+                      "loan_limit":  "cf",
+                      "approv_in_adv":  "pre",
+                      "loan_type":  "type1",
+                      "loan_purpose":  "p1",
+                      "Credit_Worthiness":  "l1",
+                      "open_credit":  "nopc",
+                      "business_or_commercial":  "nob/c",
+                      "loan_amount":  296500,
+                      "term":  360,
+                      "Neg_ammortization":  "not_neg",
+                      "interest_only":  "not_int",
+                      "lump_sum_payment":  "not_lpsm",
+                      "construction_type":  "sb",
+                      "occupancy_type":  "pr",
+                      "Secured_by":  "home",
+                      "total_units":  "1U",
+                      "income":  7500,
+                      "Credit_Score":  750,
+                      "co-applicant_credit_type":  "CIB",
+                      "submission_of_application":  "to_inst",
+                      "Region":  "North",
+                      "Security_Type":  "direct"
+                  }
+}

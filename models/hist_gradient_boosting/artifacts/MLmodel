@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Dell/OneDrive/Desktop/MLOPS Project/models/hist_gradient_boosting/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.16.1
+model_id: m-2bf2aa65dd6647eca7ff20575b689fe2
+model_size_bytes: 1076994
+model_uuid: m-71c949f712c54dca92b726def244d6ec
+prompts: null
+run_id: a5dcfb746d4b4b18a46ee10a4b40acc7
+utc_time_created: '2026-11-29 07:53:29.577865'

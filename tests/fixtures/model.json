@@ -1,0 +1,41 @@
+{
+  "id": "xgboost-3-0-0",
+  "name": "XGBoost",
+  "version": "3.0.0",
+  "framework": "XGBoost · scikit-learn pipeline",
+  "trainingDate": "2026-10-24T08:40:00Z",
+  "approvalStatus": "candidate",
+  "deploymentStatus": "not_deployed",
+  "runId": "run-2026-10-24-04",
+  "owner": "ML Engineering",
+  "artifactUri": "runs:/run-2026-10-24-04/xgboost",
+  "description": "Active candidate pending explainability and fairness sign-off.",
+  "accuracy": 0.801,
+  "rocAuc": 0.846,
+  "precision": 0.702,
+  "recall": 0.611,
+  "f1": 0.653,
+  "prAuc": 0.688,
+  "versionHistory": [
+    {
+      "version": "3.0.0",
+      "createdAt": "2026-10-24T08:40:00Z",
+      "accuracy": 0.801,
+      "rocAuc": 0.846,
+      "approvalStatus": "candidate",
+      "deploymentStatus": "not_deployed",
+      "runId": "run-2026-10-24-04",
+      "note": "Current candidate."
+    },
+    {
+      "version": "2.9.0",
+      "createdAt": "2026-09-02T10:00:00Z",
+      "accuracy": 0.774,
+      "rocAuc": 0.811,
+      "approvalStatus": "rejected",
+      "deploymentStatus": "retired",
+      "runId": "run-2026-09-02-01",
+      "note": "Rejected after fairness review."
+    }
+  ]
+}

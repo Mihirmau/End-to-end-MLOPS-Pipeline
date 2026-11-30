@@ -1,0 +1,98 @@
+{
+  "evaluationStatus": "complete",
+  "dataSource": "api",
+  "datasetName": "Held-out test split · clean.csv",
+  "modelName": "XGBoost",
+  "modelVersion": "3.0.0",
+  "evaluationDate": "2026-10-24T09:42:00Z",
+  "sampleSize": 29442,
+  "attributes": [
+    {
+      "attribute": "gender",
+      "label": "Gender",
+      "protectedAttribute": "Gender",
+      "groups": [
+        {
+          "group": "Female",
+          "sampleSize": 13210,
+          "selectionRate": 0.181,
+          "falsePositiveRate": 0.094,
+          "falseNegativeRate": 0.372,
+          "recall": 0.628
+        },
+        {
+          "group": "Male",
+          "sampleSize": 16232,
+          "selectionRate": 0.204,
+          "falsePositiveRate": 0.108,
+          "falseNegativeRate": 0.341,
+          "recall": 0.659
+        }
+      ]
+    },
+    {
+      "attribute": "age",
+      "label": "Age band",
+      "protectedAttribute": "Age",
+      "groups": [
+        {
+          "group": "<25",
+          "sampleSize": 2140,
+          "selectionRate": 0.152,
+          "falsePositiveRate": 0.081,
+          "falseNegativeRate": 0.401,
+          "recall": 0.599
+        },
+        {
+          "group": "25-34",
+          "sampleSize": 7612,
+          "selectionRate": 0.176,
+          "falsePositiveRate": 0.092,
+          "falseNegativeRate": 0.381,
+          "recall": 0.619
+        },
+        {
+          "group": "35-44",
+          "sampleSize": 7895,
+          "selectionRate": 0.198,
+          "falsePositiveRate": 0.104,
+          "falseNegativeRate": 0.352,
+          "recall": 0.648
+        },
+        {
+          "group": "45-54",
+          "sampleSize": 6408,
+          "selectionRate": 0.211,
+          "falsePositiveRate": 0.112,
+          "falseNegativeRate": 0.338,
+          "recall": 0.662
+        },
+        {
+          "group": "55-64",
+          "sampleSize": 3894,
+          "selectionRate": 0.226,
+          "falsePositiveRate": 0.121,
+          "falseNegativeRate": 0.321,
+          "recall": 0.679
+        },
+        {
+          "group": "65-74",
+          "sampleSize": 1180,
+          "selectionRate": 0.238,
+          "falsePositiveRate": 0.129,
+          "falseNegativeRate": 0.309,
+          "recall": 0.691
+        },
+        {
+          "group": ">74",
+          "sampleSize": 313,
+          "selectionRate": 0.245,
+          "falsePositiveRate": 0.133,
+          "falseNegativeRate": 0.302,
+          "recall": 0.698
+        }
+      ]
+    }
+  ],
+  "notes": "Descriptive group differences only. No pass/fail threshold is applied; results require human review."
+}

@@ -1,0 +1,77 @@
+{
+  "overallStatus": "in_progress",
+  "runId": "run-2026-10-24-04",
+  "lastUpdated": "2026-10-24T16:05:00Z",
+  "dataSource": "api",
+  "stages": [
+    {
+      "id": "data-preparation",
+      "order": 1,
+      "name": "Data Preparation",
+      "description": "Clean the extract, resolve categorical levels and build the train / test split.",
+      "status": "completed",
+      "startedAt": "2026-10-20T06:10:00Z",
+      "completedAt": "2026-10-20T08:45:00Z",
+      "owner": "A. Rao",
+      "ownerRole": "Data Engineering",
+      "artifacts": [
+        "clean.csv",
+        "train.csv",
+        "test.csv"
+      ]
+    },
+    {
+      "id": "model-training",
+      "order": 2,
+      "name": "Model Training",
+      "description": "Fit baseline, linear, bagged and boosted candidates with the shared preprocessing pipeline.",
+      "status": "completed",
+      "startedAt": "2026-10-20T09:00:00Z",
+      "completedAt": "2026-10-22T18:30:00Z",
+      "owner": "S. Khan",
+      "ownerRole": "ML Engineering",
+      "artifacts": [
+        "model.pkl",
+        "preprocessing.pkl"
+      ]
+    },
+    {
+      "id": "mlflow-tracking",
+      "order": 3,
+      "name": "MLflow Experiment Tracking",
+      "description": "Log parameters, metrics and artifacts for every candidate run.",
+      "status": "completed",
+      "startedAt": "2026-10-22T18:35:00Z",
+      "completedAt": "2026-10-23T07:20:00Z",
+      "owner": "S. Khan",
+      "ownerRole": "ML Engineering",
+      "artifacts": [
+        "mlflow-run.json"
+      ]
+    },
+    {
+      "id": "shap-explainability",
+      "order": 4,
+      "name": "SHAP Explainability",
+      "description": "Compute global importance, population summary and per-application attributions.",
+      "status": "in_progress",
+      "startedAt": "2026-10-24T15:15:00Z",
+      "completedAt": null,
+      "owner": "R. Iyer",
+      "ownerRole": "Data Science",
+      "artifacts": []
+    },
+    {
+      "id": "fairness-analysis",
+      "order": 5,
+      "name": "Fairness Analysis",
+      "description": "Evaluate selection and error-rate gaps across gender and age bands.",
+      "status": "pending",
+      "startedAt": null,
+      "completedAt": null,
+      "owner": "P. Nair",
+      "ownerRole": "Responsible AI",
+      "artifacts": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "ok",
+  "modelLoaded": true,
+  "modelName": "XGBoost",
+  "modelVersion": "3.0.0"
+}

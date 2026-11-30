@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Dell/OneDrive/Desktop/MLOPS Project/models/lightgbm/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.16.1
+model_id: m-ee5a25818f2a4c66a752d0ab1ca0801d
+model_size_bytes: 1411503
+model_uuid: m-3208a397ad5648729152aa787d77166f
+prompts: null
+run_id: 77ef589abeaa4379b8565e606d44ee05
+utc_time_created: '2026-11-29 07:54:04.718124'

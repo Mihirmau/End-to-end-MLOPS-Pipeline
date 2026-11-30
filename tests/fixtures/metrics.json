@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dummy-classifier",
+    "name": "Dummy Classifier",
+    "family": "Baseline",
+    "version": "1.0.0",
+    "accuracy": 0.612,
+    "rocAuc": 0.5,
+    "precision": 0.247,
+    "recall": 0.253,
+    "f1": 0.25,
+    "prAuc": 0.246,
+    "status": "rejected",
+    "selected": false,
+    "notes": "Majority-class reference baseline. Retained to sanity-check every candidate."
+  },
+  {
+    "id": "logistic-regression",
+    "name": "Logistic Regression",
+    "family": "Linear · interpretable",
+    "version": "1.0.0",
+    "accuracy": 0.704,
+    "rocAuc": 0.742,
+    "precision": 0.487,
+    "recall": 0.611,
+    "f1": 0.542,
+    "prAuc": 0.512,
+    "status": "under_evaluation",
+    "selected": false,
+    "notes": "Interpretable baseline used to validate the feature pipeline."
+  },
+  {
+    "id": "random-forest",
+    "name": "Random Forest",
+    "family": "Bagged trees",
+    "version": "1.0.0",
+    "accuracy": 0.761,
+    "rocAuc": 0.789,
+    "precision": 0.558,
+    "recall": 0.573,
+    "f1": 0.565,
+    "prAuc": 0.573,
+    "status": "under_evaluation",
+    "selected": false,
+    "notes": "Strong discrimination, but SHAP cost is higher than the boosted model."
+  },
+  {
+    "id": "xgboost",
+    "name": "XGBoost",
+    "family": "Gradient boosted trees",
+    "version": "3.0.0",
+    "accuracy": 0.801,
+    "rocAuc": 0.846,
+    "precision": 0.702,
+    "recall": 0.611,
+    "f1": 0.653,
+    "prAuc": 0.688,
+    "status": "candidate",
+    "selected": true,
+    "notes": "Active candidate. Approval still requires explainability, fairness and human sign-off."
+  }
+]

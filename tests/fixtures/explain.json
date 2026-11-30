@@ -1,0 +1,141 @@
+{
+  "applicationId": "APP-2026-1042",
+  "modelName": "XGBoost",
+  "modelVersion": "3.0.0",
+  "generatedAt": "2026-10-24T14:32:15Z",
+  "sampleSize": 29442,
+  "outputScale": "log_odds",
+  "baseValue": -1.42,
+  "outputValue": 0.91,
+  "globalImportance": [
+    {
+      "feature": "Credit_Score",
+      "meanAbsShap": 0.62,
+      "meanShap": -0.18
+    },
+    {
+      "feature": "loan_amount",
+      "meanAbsShap": 0.58,
+      "meanShap": 0.11
+    },
+    {
+      "feature": "income",
+      "meanAbsShap": 0.41,
+      "meanShap": -0.09
+    },
+    {
+      "feature": "term",
+      "meanAbsShap": 0.33,
+      "meanShap": 0.06
+    },
+    {
+      "feature": "loan_limit",
+      "meanAbsShap": 0.27,
+      "meanShap": 0.14
+    },
+    {
+      "feature": "Region",
+      "meanAbsShap": 0.19,
+      "meanShap": -0.04
+    }
+  ],
+  "summary": [
+    {
+      "feature": "Credit_Score",
+      "shapValue": -0.54,
+      "featureValue": 0.31
+    },
+    {
+      "feature": "Credit_Score",
+      "shapValue": -0.28,
+      "featureValue": 0.42
+    },
+    {
+      "feature": "Credit_Score",
+      "shapValue": 0.12,
+      "featureValue": 0.63
+    },
+    {
+      "feature": "Credit_Score",
+      "shapValue": 0.35,
+      "featureValue": 0.78
+    },
+    {
+      "feature": "loan_amount",
+      "shapValue": -0.41,
+      "featureValue": 0.22
+    },
+    {
+      "feature": "loan_amount",
+      "shapValue": -0.15,
+      "featureValue": 0.38
+    },
+    {
+      "feature": "loan_amount",
+      "shapValue": 0.19,
+      "featureValue": 0.61
+    },
+    {
+      "feature": "loan_amount",
+      "shapValue": 0.44,
+      "featureValue": 0.87
+    },
+    {
+      "feature": "income",
+      "shapValue": -0.31,
+      "featureValue": 0.18
+    },
+    {
+      "feature": "income",
+      "shapValue": 0.09,
+      "featureValue": 0.55
+    },
+    {
+      "feature": "income",
+      "shapValue": 0.27,
+      "featureValue": 0.81
+    },
+    {
+      "feature": "term",
+      "shapValue": -0.12,
+      "featureValue": 0.36
+    },
+    {
+      "feature": "term",
+      "shapValue": 0.14,
+      "featureValue": 0.64
+    }
+  ],
+  "contributions": [
+    {
+      "feature": "loan_limit",
+      "displayValue": "Conforming",
+      "shapValue": 0.94
+    },
+    {
+      "feature": "Region",
+      "displayValue": "North",
+      "shapValue": 0.85
+    },
+    {
+      "feature": "loan_amount",
+      "displayValue": "$320,000",
+      "shapValue": 0.48
+    },
+    {
+      "feature": "income",
+      "displayValue": "$7,400 / month",
+      "shapValue": 0.22
+    },
+    {
+      "feature": "term",
+      "displayValue": "360 months",
+      "shapValue": 0.15
+    },
+    {
+      "feature": "Credit_Score",
+      "displayValue": "684",
+      "shapValue": -0.31
+    }
+  ]
+}

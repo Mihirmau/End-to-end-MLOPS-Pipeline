@@ -1,0 +1,9 @@
+.freebuff
+.cloud-attachments
+dist
+node_modules
+backend
+models
+*.csv
+*.zip
+*.docx
